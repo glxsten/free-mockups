@@ -69,9 +69,9 @@ img{display:block;max-width:100%}
 .float{position:absolute;z-index:-1;width:clamp(120px,17vw,250px);aspect-ratio:1;opacity:.0;filter:drop-shadow(0 30px 40px rgba(0,0,0,.6));
   animation:floatIn 1.4s var(--ease) forwards,bob 7s ease-in-out infinite alternate;animation-delay:var(--d),calc(var(--d) + 1.4s)}
 .float img{width:100%;height:100%;object-fit:contain}
-@keyframes floatIn{from{opacity:0;transform:translateY(40px) rotate(var(--r)) scale(.92)}to{opacity:.7;transform:translateY(0) rotate(var(--r)) scale(1)}}
+@keyframes floatIn{from{opacity:0;transform:translateY(40px) rotate(var(--r)) scale(.92)}to{opacity:.32;transform:translateY(0) rotate(var(--r)) scale(1)}}
 @keyframes bob{from{transform:translateY(0) rotate(var(--r))}to{transform:translateY(-14px) rotate(calc(var(--r) * -.4))}}
-@media (max-width:760px){.float{opacity:.0;animation-name:floatInMobile,bob}@keyframes floatInMobile{to{opacity:.28}}}
+@media (max-width:760px){.float{opacity:.0;animation-name:floatInMobile,bob}@keyframes floatInMobile{to{opacity:.18}}}
 
 /* ── category nav ── */
 .catnav{position:sticky;top:var(--top);z-index:40;padding:14px var(--pad);background:linear-gradient(var(--bg) 65%,rgba(13,12,11,0))}
@@ -182,6 +182,6 @@ dialog#quick[open]::backdrop{animation:fadeIn .35s var(--ease)}
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;transition-delay:0ms!important}
   .marquee-track{animation:none}
   .rv{opacity:1;transform:none}
-  .float{opacity:.45}
+  .float{opacity:.3}
   .row{scroll-behavior:auto}
 }
